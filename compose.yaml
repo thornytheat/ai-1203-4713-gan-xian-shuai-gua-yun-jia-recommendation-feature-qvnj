@@ -1,0 +1,18 @@
+services:
+  freight-lane-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "18332:8000"
+    environment:
+      FREIGHT_LANE_PORT: "8000"
+      FREIGHT_LANE_DATA_DIR: "/app/data"
+      FREIGHT_LANE_CONTRACT_CONFIG: "/app/configs/feature_contracts.json"
+      FREIGHT_LANE_RUNTIME_CONFIG: "/app/configs/ranking_runtime.json"
+    volumes:
+      - freight_lane_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  freight_lane_data:

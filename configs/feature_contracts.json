@@ -1,0 +1,75 @@
+{
+  "active_version": "v2",
+  "default_time_bucket_minutes": 30,
+  "contracts": [
+    {
+      "version": "v1",
+      "status": "deprecated_compat",
+      "description": "一代干线甩挂在线特征契约：使用旧列名与窄类型标量字段",
+      "fields": {
+        "carrier_id": {"type": "str", "required": true},
+        "lane_code": {"type": "str", "required": true},
+        "snapshot_ts": {"type": "str", "required": true},
+        "ontime_pct": {"type": "int", "required": true, "min": 0, "max": 100},
+        "unit_price_fen": {"type": "int", "required": true, "min": 1},
+        "tractor_cap_ton": {"type": "int", "required": true, "min": 1},
+        "empty_return_pct": {"type": "int", "required": false, "default": 22},
+        "fleet_tag": {"type": "str", "required": false, "default": "standard"},
+        "trip_history_scores": {"type": "list_float", "required": false, "default": []}
+      },
+      "rename_map": {},
+      "type_widenings": {}
+    },
+    {
+      "version": "v2",
+      "status": "active",
+      "description": "二代干线甩挂在线特征契约：浮点准点率、元/吨公里运价、公斤级载重与多标签能力",
+      "fields": {
+        "carrier_id": {"type": "str", "required": true},
+        "lane_code": {"type": "str", "required": true},
+        "snapshot_utc": {"type": "str", "required": true},
+        "on_time_rate": {"type": "float", "required": true, "min": 0.0, "max": 1.0},
+        "quote_cny_per_ton_km": {"type": "float", "required": true, "min": 0.05},
+        "tractor_capacity_kg": {"type": "float", "required": true, "min": 1000.0},
+        "empty_return_ratio": {"type": "float", "required": false, "default": 0.22},
+        "fleet_tags": {"type": "list_str", "required": false, "default": ["standard"]},
+        "drop_hook_turns_7d": {"type": "float", "required": false, "default": 4.0},
+        "recent_trip_metrics": {"type": "list_dict", "required": false, "default": []}
+      },
+      "rename_map": {
+        "snapshot_ts": "snapshot_utc",
+        "ontime_pct": "on_time_rate",
+        "unit_price_fen": "quote_cny_per_ton_km",
+        "tractor_cap_ton": "tractor_capacity_kg",
+        "empty_return_pct": "empty_return_ratio",
+        "fleet_tag": "fleet_tags",
+        "trip_history_scores": "recent_trip_metrics"
+      },
+      "type_widenings": {
+        "on_time_rate": "int_pct_to_unit_float",
+        "quote_cny_per_ton_km": "fen_to_cny_float",
+        "tractor_capacity_kg": "ton_int_to_kg_float",
+        "empty_return_ratio": "int_pct_to_unit_float",
+        "fleet_tags": "scalar_str_to_list_str",
+        "recent_trip_metrics": "score_list_to_trip_dicts"
+      }
+    }
+  ],
+  "transform_graph": {
+    "nodes": [
+      {"name": "raw_ingest", "depends_on": []},
+      {"name": "schema_rename", "depends_on": ["raw_ingest"]},
+      {"name": "type_widen", "depends_on": ["schema_rename"]},
+      {"name": "rate_clip_scale", "depends_on": ["type_widen"]},
+      {"name": "capacity_ratio", "depends_on": ["type_widen", "rate_clip_scale"]}
+    ],
+    "scale_params": {
+      "price_reference_cny_per_ton_km": 0.42,
+      "price_scale_cny": 0.18,
+      "capacity_reference_kg": 32000.0,
+      "turns_reference_7d": 6.0,
+      "min_on_time_rate": 0.55,
+      "max_price_cny_per_ton_km": 2.50
+    }
+  }
+}

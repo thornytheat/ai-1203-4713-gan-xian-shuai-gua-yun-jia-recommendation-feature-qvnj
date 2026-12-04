@@ -1,0 +1,67 @@
+{
+  "service": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "time_bucket_minutes": 30
+  },
+  "staleness": {
+    "max_staleness_sec": 900,
+    "history_lookback_days": 30,
+    "smoothing_prior_strength": 3.0,
+    "global_prior": {
+      "on_time_rate": 0.91,
+      "quote_cny_per_ton_km": 0.44,
+      "tractor_capacity_kg": 30000.0,
+      "empty_return_ratio": 0.24,
+      "drop_hook_turns_7d": 4.2
+    }
+  },
+  "feature_join": {
+    "max_sequence_len": 6,
+    "pad_value": 0.0,
+    "feature_means": {
+      "price_competitiveness": 0.05,
+      "on_time_rate": 0.92,
+      "capacity_headroom": 0.35,
+      "empty_return_saving": 0.76,
+      "drop_hook_cadence": 0.65,
+      "seq_mean_on_time": 0.91,
+      "seq_mean_delay_norm": 0.12,
+      "seq_weighted_score": 0.88
+    },
+    "feature_stds": {
+      "price_competitiveness": 0.28,
+      "on_time_rate": 0.06,
+      "capacity_headroom": 0.22,
+      "empty_return_saving": 0.14,
+      "drop_hook_cadence": 0.25,
+      "seq_mean_on_time": 0.07,
+      "seq_mean_delay_norm": 0.15,
+      "seq_weighted_score": 0.09
+    }
+  },
+  "ranker": {
+    "temperature": 2.35,
+    "bias": 0.15,
+    "weights": {
+      "price_competitiveness": 1.35,
+      "on_time_rate": 1.15,
+      "capacity_headroom": 0.55,
+      "empty_return_saving": 0.65,
+      "drop_hook_cadence": 0.45,
+      "seq_mean_on_time": 0.85,
+      "seq_mean_delay_norm": -0.75,
+      "seq_weighted_score": 0.70,
+      "degraded_penalty": -0.40
+    },
+    "ood_guard": {
+      "max_z_distance": 5.5,
+      "max_single_feature_z": 4.8,
+      "max_energy": 3.8,
+      "min_price_cny_per_ton_km": 0.12,
+      "max_price_cny_per_ton_km": 1.65
+    },
+    "decision_threshold": 0.52,
+    "ece_bins": 10
+  }
+}

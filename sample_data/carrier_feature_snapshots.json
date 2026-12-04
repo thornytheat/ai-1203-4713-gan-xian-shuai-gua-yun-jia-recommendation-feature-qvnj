@@ -1,0 +1,183 @@
+{
+  "online_snapshots": [
+    {
+      "schema_version": "v2",
+      "carrier_id": "CAR-HUADONG-01",
+      "lane_code": "SH-GZ-TRUNK-01",
+      "snapshot_utc": "2026-12-03T01:55:00Z",
+      "on_time_rate": 0.96,
+      "quote_cny_per_ton_km": 0.39,
+      "tractor_capacity_kg": 33000.0,
+      "empty_return_ratio": 0.14,
+      "fleet_tags": ["drop_hook", "gps_verified", "cold_ready"],
+      "drop_hook_turns_7d": 7.5,
+      "recent_trip_metrics": [
+        {"on_time": 0.98, "delay_hours": 0.1, "score": 0.95},
+        {"on_time": 0.96, "delay_hours": 0.2, "score": 0.93},
+        {"on_time": 0.95, "delay_hours": 0.3, "score": 0.91},
+        {"on_time": 0.97, "delay_hours": 0.1, "score": 0.94}
+      ]
+    },
+    {
+      "schema_version": "v1",
+      "carrier_id": "CAR-NANFANG-02",
+      "lane_code": "SH-GZ-TRUNK-01",
+      "snapshot_ts": "2026-12-03T09:52:00+08:00",
+      "ontime_pct": 93,
+      "unit_price_fen": 40,
+      "tractor_cap_ton": 32,
+      "empty_return_pct": 18,
+      "fleet_tag": "drop_hook",
+      "trip_history_scores": [0.92, 0.89]
+    },
+    {
+      "schema_version": "v2",
+      "carrier_id": "CAR-STALE-03",
+      "lane_code": "SH-GZ-TRUNK-01",
+      "snapshot_utc": "2026-12-03T00:10:00Z",
+      "on_time_rate": 0.88,
+      "quote_cny_per_ton_km": 0.43,
+      "tractor_capacity_kg": 30000.0,
+      "empty_return_ratio": 0.26,
+      "fleet_tags": ["standard"],
+      "drop_hook_turns_7d": 3.0,
+      "recent_trip_metrics": [
+        {"on_time": 0.86, "delay_hours": 1.1, "score": 0.82}
+      ]
+    },
+    {
+      "schema_version": "v2",
+      "carrier_id": "CAR-JIANGSU-04",
+      "lane_code": "SZ-WH-TRUNK-02",
+      "snapshot_utc": "2026-12-03T01:58:00Z",
+      "on_time_rate": 0.95,
+      "quote_cny_per_ton_km": 0.42,
+      "tractor_capacity_kg": 31000.0,
+      "empty_return_ratio": 0.16,
+      "fleet_tags": ["drop_hook", "express"],
+      "drop_hook_turns_7d": 6.4,
+      "recent_trip_metrics": [
+        {"on_time": 0.95, "delay_hours": 0.2, "score": 0.92},
+        {"on_time": 0.94, "delay_hours": 0.3, "score": 0.90},
+        {"on_time": 0.96, "delay_hours": 0.1, "score": 0.93}
+      ]
+    },
+    {
+      "schema_version": "v1",
+      "carrier_id": "CAR-HUBEI-05",
+      "lane_code": "SZ-WH-TRUNK-02",
+      "snapshot_ts": "2026-12-03T09:50:00+08:00",
+      "ontime_pct": 91,
+      "unit_price_fen": 45,
+      "tractor_cap_ton": 30,
+      "empty_return_pct": 21,
+      "fleet_tag": "trunk_regular",
+      "trip_history_scores": [0.87]
+    },
+    {
+      "schema_version": "v2",
+      "carrier_id": "CAR-BOHAI-06",
+      "lane_code": "TJ-HZ-TRUNK-03",
+      "snapshot_utc": "2026-12-03T01:54:00Z",
+      "on_time_rate": 0.94,
+      "quote_cny_per_ton_km": 0.40,
+      "tractor_capacity_kg": 34000.0,
+      "empty_return_ratio": 0.15,
+      "fleet_tags": ["drop_hook", "dual_driver"],
+      "drop_hook_turns_7d": 6.8,
+      "recent_trip_metrics": [
+        {"on_time": 0.94, "delay_hours": 0.25, "score": 0.91},
+        {"on_time": 0.93, "delay_hours": 0.35, "score": 0.89}
+      ]
+    },
+    {
+      "schema_version": "v2",
+      "carrier_id": "CAR-OOD-99",
+      "lane_code": "SH-GZ-TRUNK-01",
+      "snapshot_utc": "2026-12-03T01:57:00Z",
+      "on_time_rate": 0.99,
+      "quote_cny_per_ton_km": 4.95,
+      "tractor_capacity_kg": 95000.0,
+      "empty_return_ratio": 0.01,
+      "fleet_tags": ["unverified_outlier"],
+      "drop_hook_turns_7d": 42.0,
+      "recent_trip_metrics": [
+        {"on_time": 1.0, "delay_hours": 0.0, "score": 1.0}
+      ]
+    }
+  ],
+  "historical_settlements": [
+    {
+      "lane_code": "SH-GZ-TRUNK-01",
+      "tractor_type": "4x2_drop_hook",
+      "carrier_id": "CAR-HUADONG-01",
+      "event_utc": "2026-11-28T06:00:00Z",
+      "on_time_rate": 0.95,
+      "quote_cny_per_ton_km": 0.40,
+      "tractor_capacity_kg": 32500.0,
+      "empty_return_ratio": 0.16,
+      "drop_hook_turns_7d": 6.8,
+      "accepted_label": 1
+    },
+    {
+      "lane_code": "SH-GZ-TRUNK-01",
+      "tractor_type": "4x2_drop_hook",
+      "carrier_id": "CAR-STALE-03",
+      "event_utc": "2026-11-30T10:00:00Z",
+      "on_time_rate": 0.90,
+      "quote_cny_per_ton_km": 0.42,
+      "tractor_capacity_kg": 31000.0,
+      "empty_return_ratio": 0.22,
+      "drop_hook_turns_7d": 4.5,
+      "accepted_label": 1
+    },
+    {
+      "lane_code": "SH-GZ-TRUNK-01",
+      "tractor_type": "6x4_drop_hook",
+      "carrier_id": "CAR-NANFANG-02",
+      "event_utc": "2026-12-01T14:00:00Z",
+      "on_time_rate": 0.92,
+      "quote_cny_per_ton_km": 0.41,
+      "tractor_capacity_kg": 32000.0,
+      "empty_return_ratio": 0.19,
+      "drop_hook_turns_7d": 5.4,
+      "accepted_label": 1
+    },
+    {
+      "lane_code": "SZ-WH-TRUNK-02",
+      "tractor_type": "4x2_drop_hook",
+      "carrier_id": "CAR-JIANGSU-04",
+      "event_utc": "2026-12-01T08:00:00Z",
+      "on_time_rate": 0.94,
+      "quote_cny_per_ton_km": 0.43,
+      "tractor_capacity_kg": 31000.0,
+      "empty_return_ratio": 0.18,
+      "drop_hook_turns_7d": 5.8,
+      "accepted_label": 1
+    },
+    {
+      "lane_code": "TJ-HZ-TRUNK-03",
+      "tractor_type": "6x4_drop_hook",
+      "carrier_id": "CAR-BOHAI-06",
+      "event_utc": "2026-12-02T04:00:00Z",
+      "on_time_rate": 0.93,
+      "quote_cny_per_ton_km": 0.41,
+      "tractor_capacity_kg": 33500.0,
+      "empty_return_ratio": 0.17,
+      "drop_hook_turns_7d": 6.2,
+      "accepted_label": 1
+    },
+    {
+      "lane_code": "SH-GZ-TRUNK-01",
+      "tractor_type": "4x2_drop_hook",
+      "carrier_id": "CAR-FUTURE-LEAK",
+      "event_utc": "2026-12-05T12:00:00Z",
+      "on_time_rate": 0.60,
+      "quote_cny_per_ton_km": 0.99,
+      "tractor_capacity_kg": 18000.0,
+      "empty_return_ratio": 0.65,
+      "drop_hook_turns_7d": 1.0,
+      "accepted_label": 0
+    }
+  ]
+}

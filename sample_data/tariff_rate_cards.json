@@ -1,0 +1,50 @@
+[
+  {
+    "lane_code": "SH-GZ-TRUNK-01",
+    "origin_hub": "上海嘉定分拨中心",
+    "destination_hub": "广州白云甩挂站",
+    "standard_distance_km": 1460.0,
+    "base_hook_fee_cny": 680.0,
+    "benchmark_cny_per_ton_km": 0.41,
+    "trailer_swap_subsidy_cny": 220.0,
+    "return_load_discount_rate": 0.08,
+    "sla_hours": 24.0,
+    "max_legal_payload_kg": 34000.0
+  },
+  {
+    "lane_code": "SZ-WH-TRUNK-02",
+    "origin_hub": "苏州昆山枢纽",
+    "destination_hub": "武汉东西湖甩挂园",
+    "standard_distance_km": 780.0,
+    "base_hook_fee_cny": 460.0,
+    "benchmark_cny_per_ton_km": 0.44,
+    "trailer_swap_subsidy_cny": 160.0,
+    "return_load_discount_rate": 0.06,
+    "sla_hours": 14.0,
+    "max_legal_payload_kg": 32000.0
+  },
+  {
+    "lane_code": "TJ-HZ-TRUNK-03",
+    "origin_hub": "天津滨海集散中心",
+    "destination_hub": "杭州萧山干线港",
+    "standard_distance_km": 1180.0,
+    "base_hook_fee_cny": 560.0,
+    "benchmark_cny_per_ton_km": 0.42,
+    "trailer_swap_subsidy_cny": 190.0,
+    "return_load_discount_rate": 0.07,
+    "sla_hours": 19.0,
+    "max_legal_payload_kg": 34000.0
+  },
+  {
+    "lane_code": "ZZ-CD-TRUNK-04",
+    "origin_hub": "郑州航空港分拨中心",
+    "destination_hub": "成都双流甩挂基地",
+    "standard_distance_km": 1240.0,
+    "base_hook_fee_cny": 600.0,
+    "benchmark_cny_per_ton_km": 0.46,
+    "trailer_swap_subsidy_cny": 210.0,
+    "return_load_discount_rate": 0.05,
+    "sla_hours": 22.0,
+    "max_legal_payload_kg": 33000.0
+  }
+]

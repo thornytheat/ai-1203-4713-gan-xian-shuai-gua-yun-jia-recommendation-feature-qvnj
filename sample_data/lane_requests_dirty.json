@@ -1,0 +1,67 @@
+[
+  {
+    "request_id": "REQ-DIRTY-NEG-WEIGHT",
+    "lane_code": "SH-GZ-TRUNK-01",
+    "origin_hub": "上海嘉定分拨中心",
+    "destination_hub": "广州白云甩挂站",
+    "dispatch_time": "2026-12-03T02:00:00Z",
+    "cargo_weight": -4.5,
+    "weight_unit": "吨",
+    "line_distance": 1460,
+    "distance_unit": "km",
+    "tractor_type": "4x2_drop_hook",
+    "candidate_carrier_ids": ["CAR-HUADONG-01"]
+  },
+  {
+    "request_id": "REQ-DIRTY-BAD-UNIT",
+    "lane_code": "SZ-WH-TRUNK-02",
+    "origin_hub": "苏州昆山枢纽",
+    "destination_hub": "武汉东西湖甩挂园",
+    "dispatch_time": "2026-12-03T10:15:00+08:00",
+    "cargo_weight": 12.0,
+    "weight_unit": "boxes",
+    "line_distance": 780,
+    "distance_unit": "km",
+    "tractor_type": "4x2_drop_hook",
+    "candidate_carrier_ids": ["CAR-JIANGSU-04"]
+  },
+  {
+    "request_id": "REQ-DIRTY-BAD-TIME",
+    "lane_code": "TJ-HZ-TRUNK-03",
+    "origin_hub": "天津滨海集散中心",
+    "destination_hub": "杭州萧山干线港",
+    "dispatch_time": "2026/13/99 25:61",
+    "cargo_weight": 15.0,
+    "weight_unit": "吨",
+    "line_distance": 1180,
+    "distance_unit": "km",
+    "tractor_type": "6x4_drop_hook",
+    "candidate_carrier_ids": ["CAR-BOHAI-06"]
+  },
+  {
+    "request_id": "REQ-DIRTY-OOD-AND-STALE",
+    "lane_code": "SH-GZ-TRUNK-01",
+    "origin_hub": "上海嘉定分拨中心",
+    "destination_hub": "广州白云甩挂站",
+    "dispatch_time": "2026-12-03T02:00:00Z",
+    "cargo_weight": 16.0,
+    "weight_unit": "吨",
+    "line_distance": 1460,
+    "distance_unit": "km",
+    "tractor_type": "4x2_drop_hook",
+    "candidate_carrier_ids": ["CAR-OOD-99", "CAR-STALE-03", "CAR-UPSTREAM-TIMEOUT"]
+  },
+  {
+    "request_id": "REQ-DIRTY-EMPTY-CANDIDATES",
+    "lane_code": "ZZ-CD-TRUNK-04",
+    "origin_hub": "郑州航空港分拨中心",
+    "destination_hub": "成都双流甩挂基地",
+    "dispatch_time": "2026-12-03T10:00:00+08:00",
+    "cargo_weight": 19.0,
+    "weight_unit": "吨",
+    "line_distance": 1240,
+    "distance_unit": "km",
+    "tractor_type": "6x4_drop_hook",
+    "candidate_carrier_ids": []
+  }
+]
