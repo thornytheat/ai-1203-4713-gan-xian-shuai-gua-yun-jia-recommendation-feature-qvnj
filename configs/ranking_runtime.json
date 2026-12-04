@@ -63,5 +63,17 @@
     },
     "decision_threshold": 0.52,
     "ece_bins": 10
+  },
+  "round_trip": {
+    "near_departure_minutes": 120.0,
+    "turnaround_hours": 2.0,
+    "travel_speed_kmh": 60.0,
+    "max_connect_wait_hours": 12.0,
+    "paired_discount_rate": null,
+    "default_return_rate_cny_per_ton_km": 0.42,
+    "return_base_fee_cny": 0.0,
+    "default_pairing_capacity_kg": 34000.0,
+    "min_quote_lead_minutes": 0.0,
+    "lock_id_prefix": "RTL"
   }
 }

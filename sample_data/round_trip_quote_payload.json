@@ -1,0 +1,72 @@
+{
+  "as_of_utc": "2026-12-02T23:00:00Z",
+  "request": {
+    "request_id": "REQ-RT-DEMO-SHGZ-001",
+    "lane_code": "SH-GZ-TRUNK-01",
+    "origin_hub": "上海嘉定分拨中心",
+    "destination_hub": "广州白云甩挂站",
+    "dispatch_time": "2026-12-03T10:00:00+08:00",
+    "cargo_weight": 18.5,
+    "weight_unit": "吨",
+    "line_distance": 1460,
+    "distance_unit": "km",
+    "tractor_type": "4x2_drop_hook",
+    "requested_contract_version": "v2",
+    "candidate_carrier_ids": ["CAR-HUADONG-01", "CAR-NANFANG-02", "CAR-STALE-03"]
+  },
+  "return_orders": [
+    {
+      "return_order_id": "RT-GZSH-20261203-CONF-01",
+      "lane_code": "GZ-SH-TRUNK-01",
+      "origin_hub": "广州白云甩挂站",
+      "destination_hub": "上海嘉定分拨中心",
+      "ready_utc": "2026-12-04T03:30:00Z",
+      "pickup_deadline_utc": "2026-12-04T09:00:00Z",
+      "delivery_deadline_utc": "2026-12-05T09:00:00Z",
+      "distance_km": 1460,
+      "cargo_weight": 16.0,
+      "weight_unit": "吨",
+      "rate_cny_per_ton_km": 0.42,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "confirmed"
+    },
+    {
+      "return_order_id": "RT-GZSH-20261203-PEND-02",
+      "lane_code": "GZ-SH-TRUNK-01",
+      "origin_hub": "广州白云甩挂站",
+      "destination_hub": "上海嘉定分拨中心",
+      "ready_utc": "2026-12-04T05:00:00Z",
+      "pickup_deadline_utc": "2026-12-04T10:00:00Z",
+      "delivery_deadline_utc": "2026-12-05T10:00:00Z",
+      "distance_km": 1460,
+      "cargo_weight": 15.2,
+      "weight_unit": "吨",
+      "rate_cny_per_ton_km": 0.40,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "pending"
+    },
+    {
+      "return_order_id": "RT-GZSH-20261203-CANC-03",
+      "lane_code": "GZ-SH-TRUNK-01",
+      "origin_hub": "广州白云甩挂站",
+      "destination_hub": "上海嘉定分拨中心",
+      "ready_utc": "2026-12-04T02:30:00Z",
+      "pickup_deadline_utc": "2026-12-04T08:00:00Z",
+      "delivery_deadline_utc": "2026-12-05T08:00:00Z",
+      "distance_km": 1460,
+      "cargo_weight": 17.5,
+      "weight_unit": "吨",
+      "freight_cny": 10200.0,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "confirmed"
+    }
+  ],
+  "cancellations": [
+    {
+      "return_order_id": "RT-GZSH-20261203-CANC-03",
+      "cancelled_utc": "2026-12-02T22:30:00Z",
+      "received_utc": "2026-12-02T22:45:00Z",
+      "reason": "返程货主临时撤单，撤单记录晚到台账"
+    }
+  ]
+}

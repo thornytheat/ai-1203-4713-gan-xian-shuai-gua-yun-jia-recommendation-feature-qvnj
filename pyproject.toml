@@ -12,3 +12,8 @@ dependencies = []
 
 [project.scripts]
 freight-lane-features = "freight_lane_features.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

@@ -180,6 +180,7 @@ class TariffFeatureJoiner:
         request: NormalizedLaneRequest,
         rate_card: TariffRateCard,
         resolved_candidates: Sequence[ResolvedCarrierFeature],
+        quote_overrides: dict[str, float] | None = None,
     ) -> list[JoinedCarrierVector]:
         if not resolved_candidates:
             return []
@@ -191,12 +192,18 @@ class TariffFeatureJoiner:
         )
         pooled_sequences = pool_masked_sequence_batch(padded_batch, resolved_candidates)
         vectors: list[JoinedCarrierVector] = []
+        overrides = quote_overrides or {}
 
         for idx, resolved in enumerate(resolved_candidates):
             feature = resolved.feature
             estimated_quote, benchmark_quote = estimate_tariff_quote(
                 request, rate_card, resolved
             )
+            # 往返配对锁价链路传入「实际能兑现的运价」覆盖统计折扣报价；
+            # 缺省（既有链路）时保持原公式与输出完全不变。
+            override = overrides.get(feature.carrier_id)
+            if override is not None:
+                estimated_quote = max(100.0, float(override))
             price_competitiveness = (benchmark_quote - estimated_quote) / max(1.0, benchmark_quote)
             capacity_sufficient = feature.tractor_capacity_kg >= request.cargo_weight_kg
             capacity_headroom = (

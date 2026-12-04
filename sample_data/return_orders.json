@@ -1,0 +1,83 @@
+{
+  "description": "干线往返配对返程单目录样例：与 lane_requests_normal.json 的去程班次按反向枢纽与时间窗对齐。",
+  "return_orders": [
+    {
+      "return_order_id": "RT-GZSH-20261203-CONF-01",
+      "lane_code": "GZ-SH-TRUNK-01",
+      "origin_hub": "广州白云甩挂站",
+      "destination_hub": "上海嘉定分拨中心",
+      "ready_utc": "2026-12-04T03:30:00Z",
+      "pickup_deadline_utc": "2026-12-04T09:00:00Z",
+      "delivery_deadline_utc": "2026-12-05T09:00:00Z",
+      "distance_km": 1460,
+      "cargo_weight": 16.0,
+      "weight_unit": "吨",
+      "rate_cny_per_ton_km": 0.42,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "confirmed",
+      "note": "SH-GZ 去程 2026-12-03T02:00Z 发车，约 24h20m 到广州，+2h 甩挂周转后可接"
+    },
+    {
+      "return_order_id": "RT-GZSH-20261203-PEND-02",
+      "lane_code": "GZ-SH-TRUNK-01",
+      "origin_hub": "广州白云甩挂站",
+      "destination_hub": "上海嘉定分拨中心",
+      "ready_utc": "2026-12-04T05:00:00Z",
+      "pickup_deadline_utc": "2026-12-04T10:00:00Z",
+      "delivery_deadline_utc": "2026-12-05T10:00:00Z",
+      "distance_km": 1460,
+      "cargo_weight": 15.2,
+      "weight_unit": "吨",
+      "rate_cny_per_ton_km": 0.40,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "pending",
+      "note": "返程货尚未最终确定，临发车窗口内不得据此报折扣"
+    },
+    {
+      "return_order_id": "RT-GZSH-20261203-CANC-03",
+      "lane_code": "GZ-SH-TRUNK-01",
+      "origin_hub": "广州白云甩挂站",
+      "destination_hub": "上海嘉定分拨中心",
+      "ready_utc": "2026-12-04T02:30:00Z",
+      "pickup_deadline_utc": "2026-12-04T08:00:00Z",
+      "delivery_deadline_utc": "2026-12-05T08:00:00Z",
+      "distance_km": 1460,
+      "cargo_weight": 17.5,
+      "weight_unit": "吨",
+      "freight_cny": 10200.0,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "confirmed",
+      "note": "该单可能收到晚到撤单记录，见 round_trip_quote_payload.json 的 cancellations"
+    },
+    {
+      "return_order_id": "RT-WHSZ-20261203-CONF-04",
+      "lane_code": "WH-SZ-TRUNK-02",
+      "origin_hub": "武汉东西湖甩挂园",
+      "destination_hub": "苏州昆山枢纽",
+      "ready_utc": "2026-12-03T16:00:00Z",
+      "pickup_deadline_utc": "2026-12-03T22:00:00Z",
+      "delivery_deadline_utc": "2026-12-04T10:00:00Z",
+      "distance_km": 780,
+      "cargo_weight": 13.0,
+      "weight_unit": "吨",
+      "rate_cny_per_ton_km": 0.45,
+      "tractor_type": "4x2_drop_hook",
+      "confirmation_status": "confirmed"
+    },
+    {
+      "return_order_id": "RT-HZTJ-20261203-PEND-05",
+      "lane_code": "HZ-TJ-TRUNK-03",
+      "origin_hub": "杭州萧山干线港",
+      "destination_hub": "天津滨海集散中心",
+      "ready_utc": "2026-12-03T22:00:00Z",
+      "pickup_deadline_utc": "2026-12-04T04:00:00Z",
+      "delivery_deadline_utc": "2026-12-04T22:00:00Z",
+      "distance_km": 1180,
+      "cargo_weight": 20.0,
+      "weight_unit": "吨",
+      "rate_cny_per_ton_km": 0.41,
+      "tractor_type": "6x4_drop_hook",
+      "confirmation_status": "pending"
+    }
+  ]
+}
